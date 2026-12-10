@@ -1,1 +1,1 @@
-# Ayr-k-8
+# Ayrık Matematik çalışmalarına devam ediyoruz.
